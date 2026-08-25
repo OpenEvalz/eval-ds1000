@@ -1,0 +1,47 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "ds1000",
+    "slug": "ds1000",
+    "title": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+    "group": "Coding",
+    "tags": [],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/ds1000",
+    "inspect_ai": "0.3.260",
+    "eval_version": "3-B",
+    "dependency": ""
+  },
+  "execution": {
+    "class": "sandbox-local",
+    "cost_class": "high",
+    "sandbox": [
+      "scorer"
+    ],
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "ds1000",
+      "samples": 1000
+    }
+  ],
+  "total_samples": 1000,
+  "external_assets": [
+    {
+      "type": "huggingface",
+      "source": "xlangai/DS-1000",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
